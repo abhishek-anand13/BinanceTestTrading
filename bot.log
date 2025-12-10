@@ -1,0 +1,10 @@
+2025-12-10 02:23:06,647 - ERROR - Invalid symbol: BTC
+2025-12-10 02:23:06,647 - ERROR - Limit Order Failed: Invalid symbol format (e.g., BTCUSDT expected).
+2025-12-10 02:23:32,201 - INFO - Placing Market Order: BUY 2.0 BTCUSD
+2025-12-10 02:23:35,746 - ERROR - Market Order Failed: binance does not have market symbol BTCUSD
+2025-12-10 02:35:27,179 - INFO - Starting TWAP: BUY 2.0 BTC/USD over 3m in 4 chunks
+2025-12-10 02:35:27,180 - INFO - TWAP Chunk 1/4: Placing 0.5 BTC/USD
+2025-12-10 02:35:30,484 - ERROR - TWAP Failed: binance amount of BTC/USD:BTC must be greater than minimum amount precision of 1
+2025-12-10 02:38:04,665 - INFO - Starting TWAP: BUY 6.0 BTC/USDT over 1m in 3 chunks
+2025-12-10 02:38:04,665 - INFO - TWAP Chunk 1/3: Placing 2 BTC/USDT
+2025-12-10 02:38:04,666 - ERROR - TWAP Failed: binance testnet/sandbox mode is not supported for futures anymore, please check the deprecation announcement https://t.me/ccxt_announcements/92 and consider using the demo trading instead.
